@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+	<meta charset="UTF-8">
+	<title>Фан клуб</title>
+</head>
+<body>
+
+<h1>Фан-клубқа сауалнама</h1>
+
+<form>
+	<p>Сүйікті клубыңыз:</p>
+
+	<label><input type="radio" name="club" value="Қайрат"> Қайрат</label>
+	<label><input type="radio" name="club" value="Астана"> Астана</label>
+	<label><input type="radio" name="club" value="Тобыл"> Тобыл</label>
+
+	<p>Қай іс-шараларға қатысасыз?</p>
+
+	<input type="checkbox" name="match" value="home"> Үй матчтары<br>
+	<input type="checkbox" name="match" value="away"> Қонақтағы матчтар<br>
+	<input type="checkbox" name="kezdesy" value="players"> Футболшылармен кездесу<br>
+
+	<p>Билет саны: <input type="number" name="ticket_count" value="2"></p>
+
+	<p>Клубтың ойынын бағалаңыз (0-10):
+	<input type="range" name="rating" min="0" max="10" value="7"></p>
+
+	<p>Жанкүйер шарфының түсі:
+	<input type="color" name="scarf_color" value="yellow"></p>
+
+	<input type="submit" value="Жіберу">
+</form>
+
+</body>
+</html>
